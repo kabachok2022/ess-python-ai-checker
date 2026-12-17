@@ -4,7 +4,7 @@
 
 ### 1. Подготовка
 
-1. Откройте файл [`Checker_8_6_running.ipynb`](testing/moodle_export_example.xlsx) в репозитории.
+1. Откройте файл [Checker_8_6_running.ipynb](checker/ноутбук%20Checker_8_6_running.ipynb) в репозитории..
 2. Сохраните его копию на Google Drive.
 3. Откройте копию в Google Colab.
 4. Убедитесь, что у вас есть API-ключ Yandex AI Studio и доступ к используемой конфигурации ИИ-агента.
